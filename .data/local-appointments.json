@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sp6qtJRbjNWav61tGUFS",
+    "shopId": "default-shop",
+    "customerId": "6a0609c659a0c97bdcd68bdd",
+    "serviceId": "1",
+    "serviceName": "Master Haircut",
+    "serviceDuration": 30,
+    "barberId": "2",
+    "date": "2026-05-20",
+    "time": "11:30",
+    "status": "confirmed",
+    "paymentStatus": "pending",
+    "createdAt": 1778826449004,
+    "updatedAt": 1778828308367,
+    "notes": "RAHUL",
+    "changeRequested": false
+  },
+  {
+    "id": "z6GfhacAC5fgnphUgEra",
+    "shopId": "default-shop",
+    "customerId": "6a0609c659a0c97bdcd68bdd",
+    "serviceId": "1",
+    "serviceName": "Master Haircut",
+    "serviceDuration": 30,
+    "barberId": "1",
+    "date": "2026-05-18",
+    "time": "15:00",
+    "status": "confirmed",
+    "paymentStatus": "pending",
+    "createdAt": 1778828284886,
+    "updatedAt": 1778828300928,
+    "notes": "RAHUL",
+    "changeRequested": false
+  }
+]
